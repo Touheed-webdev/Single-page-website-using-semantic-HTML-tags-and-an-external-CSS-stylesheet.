@@ -1,0 +1,103 @@
+/* Global reset & body background */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+}
+
+/* Main card styling & shadow mechanics */
+.profile-card {
+    background-color: #ffffff;
+    width: 380px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Profile Image customization */
+.avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #007bff;
+    object-fit: cover;
+}
+
+/* Typography layout adjustment */
+    h1 {
+    color: #333333;
+    margin: 15px 0 5px 0;
+    font-size: 24px;
+}
+
+.tagline {
+    color: #666666;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+h2, h3 {
+    color: #007bff;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+    padding-bottom: 5px;
+}
+
+/* List realignment */
+.skills-list {
+    text-align: left;
+    padding-left: 20px;
+    color: #444444;
+}
+
+.skills-list li {
+    margin-bottom: 5px;
+}
+
+/* Form field configuration */
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555555;
+    font-size: 14px;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    box-sizing: border-box; /* Ensures padding does not break width */
+}
+
+/* 7. Interactive Submission Button Styles */
+.submit-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    width: 100%;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.2s ease-in-out;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
